@@ -17,6 +17,7 @@
 
 #ifdef Q_OS_SYMBIAN
 #include <akndiscreetpopup.h>
+#include <avkon.hrh>  // KAknDiscreetPopupDurationLong / LightsOn
 #include <coemain.h>
 #include <e32base.h>
 #include <random.h>
